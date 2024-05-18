@@ -16,7 +16,7 @@ Here is a reposting of the demo video, the same from the read.me.
 
 https://youtube.com/shorts/7UGwvJfNXc8?feature=share
 
-With $40-50 and 24 hours put into the project I like the progress I made and believe I would be able to approach something similar in the future with more confidence.
+Just reinstating the conclusion made in the read.me. I believe that I achieved a fairly close model to what a flipper can be in a pinball machine. I was able to attempt and get an output for all of the main parts of the system. And I also, though only for a moment, was able to get a quality output. With the resources I placed into this project I like the outcome I got but recognize there is many places to improve upon.
 
 I did a fair amount of research for this project including some articles and Youtube videos. These sources will be listed below:
 
