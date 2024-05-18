@@ -1,4 +1,6 @@
-The general goal with this project as previously mentioned was to create flippers for a pinball machine. I came into this project will very little experience with solenoids and independent higher (than 5V) circuits. I made some mistakes such as damaging components and an Arduino due to not setting up my circuit. So much so that I damaged my solenoids, which I can't say for certain is true except for the fact that the last time I used them they were very hot.
+The general goal with this project as previously mentioned was to create flippers for a pinball machine. I came into this project will very little experience with solenoids and independent higher voltage (than 5V) circuits. I made some mistakes such as damaging components and an Arduino due to not setting up my circuit. So much so that I damaged my solenoids, which I can't say for certain is true except for the fact that the last time I used them they were very hot.
+
+For the purposes of prototyping the flippers I believe I was able to make a fairly quality product with a working circuit and compatible Arduino code. The paddles I made were pretty weak however, having very poor strength and overall the ability of the paddle to launch the ball was quite sour.
 
 I created some schematics in addition to the ones in the read.me, these are slightly harder to read but are still useful for understanding the circuit. The first schematic is the solenoid and the second is the button.
 
@@ -9,6 +11,8 @@ I created some schematics in addition to the ones in the read.me, these are slig
 Here is a reposting of the demo video, the same from the read.me.
 
 https://youtube.com/shorts/7UGwvJfNXc8?feature=share
+
+With $40-50 and 24 hours put into the project I like the progress I made and believe I would be able to approach something similar in the future with more confidence.
 
 I did a fair amount of research for this project including some articles and Youtube videos. These sources will be listed below:
 
