@@ -6,6 +6,10 @@ I created some schematics in addition to the ones in the read.me, these are slig
 
 ![buttonCircuit](https://github.com/LoganRauh/ECE-484-Individual-Project-3/assets/94214499/2f17f83e-e6c0-4192-be90-2e8ca20b9234)
 
+Here is a reposting of the demo video, the same from the read.me.
+
+
+
 I did a fair amount of research for this project including some articles and Youtube videos. These sources will be listed below:
 
 * https://www.youtube.com/watch?v=nwVRMU9grSI
