@@ -8,6 +8,10 @@ I created some schematics in addition to the ones in the read.me, these are slig
 
 ![buttonCircuit](https://github.com/LoganRauh/ECE-484-Individual-Project-3/assets/94214499/2f17f83e-e6c0-4192-be90-2e8ca20b9234)
 
+Below is a picture of my circuit.
+
+![20240517_101839](https://github.com/LoganRauh/ECE-484-Individual-Project-3/assets/94214499/c7f25972-084e-4fba-8660-91c7376d36c4)
+
 Here is a reposting of the demo video, the same from the read.me.
 
 https://youtube.com/shorts/7UGwvJfNXc8?feature=share
