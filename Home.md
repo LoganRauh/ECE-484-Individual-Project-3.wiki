@@ -8,7 +8,7 @@ I created some schematics in addition to the ones in the read.me, these are slig
 
 Here is a reposting of the demo video, the same from the read.me.
 
-
+https://youtube.com/shorts/7UGwvJfNXc8?feature=share
 
 I did a fair amount of research for this project including some articles and Youtube videos. These sources will be listed below:
 
