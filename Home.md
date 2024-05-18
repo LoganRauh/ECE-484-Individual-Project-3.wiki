@@ -8,11 +8,11 @@ I created some schematics in addition to the ones in the read.me, these are slig
 
 I did a fair amount of research for this project including some articles and Youtube videos. These sources will be listed below:
 
-https://www.youtube.com/watch?v=nwVRMU9grSI
-https://www.youtube.com/watch?v=Yh3TLXihUps&t=474s
-https://www.youtube.com/watch?v=67hDDnlqaKc
-https://www.youtube.com/watch?v=RfrDtAEQ95c
-https://www.youtube.com/watch?v=UPxMSLY7oCo&t=73s
+* https://www.youtube.com/watch?v=nwVRMU9grSI
+* https://www.youtube.com/watch?v=Yh3TLXihUps&t=474s
+* https://www.youtube.com/watch?v=67hDDnlqaKc
+* https://www.youtube.com/watch?v=RfrDtAEQ95c
+* https://www.youtube.com/watch?v=UPxMSLY7oCo&t=73s
 
-https://fdproj.wordpress.com/2016/10/10/diy-pinball-solenoids/
-https://core-electronics.com.au/guides/solenoid-control-with-arduino/
+* https://fdproj.wordpress.com/2016/10/10/diy-pinball-solenoids/
+* https://core-electronics.com.au/guides/solenoid-control-with-arduino/
